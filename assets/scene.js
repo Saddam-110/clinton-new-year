@@ -45,7 +45,7 @@
     } });
     // patrol ute on the perimeter track, driven by t
     const d = (t - 0.66) / 0.34; if (d > 0 && !o.noUte) {
-      const L = Math.min(W * 0.34, H * 0.42), u = L / 100, X = -L * 1.1 + d * (W * 0.62 + L * 0.5), Y = H - 9 * u, q = (x, y) => [X + x * u, Y - y * u];
+      const L = o.ute || Math.min(W * 0.34, H * 0.42), u = L / 100, X = -L * 1.1 + d * (W * 0.62 + L * 0.5), Y = H - 9 * u, q = (x, y) => [X + x * u, Y - y * u];
       g.fillStyle = css(mix(soil, [12, 10, 12], 0.35 + dark * 0.35)); g.fillRect(0, Y - 3 * u, W, H - Y + 3 * u);
       if (dark > 0) { const b = g.createLinearGradient(...q(98, 14), ...q(250, 10)); b.addColorStop(0, `rgba(255,240,196,${0.72 * dark})`); b.addColorStop(1, 'rgba(255,240,196,0)'); g.fillStyle = b; g.beginPath(); g.moveTo(...q(98, 17)); g.lineTo(...q(260, 40)); g.lineTo(...q(260, -9)); g.lineTo(...q(98, 11)); g.fill(); }
       const body = mix([176, 184, 190], [84, 94, 108], dark); g.fillStyle = css(body); g.beginPath(); [[1, 8], [1, 25], [35, 25], [37, 41], [62, 41], [74, 27], [95, 25], [99, 21], [99, 8]].forEach((v, n) => n ? g.lineTo(...q(...v)) : g.moveTo(...q(...v))); g.closePath(); g.fill();
