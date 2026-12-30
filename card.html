@@ -1,14 +1,211 @@
-<!doctype html><html lang="en-AU"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Happy New Year 2027 | TechsoulPRO</title>
-<meta property="og:title" content="Happy New Year, Vivek and RJ"><meta property="og:description" content="A New Year card from Saddam at TechsoulPRO."><meta property="og:image" content="https://saddam-110.github.io/clinton-new-year/assets/card-for-clinton.png">
-<style>@font-face{font-family:Overpass;src:url(assets/overpass.woff2) format("woff2");font-weight:400 900}*{box-sizing:border-box}body{margin:0;min-height:100svh;background:#060d20;color:#fff;font:500 1rem/1.4 Overpass,Arial,sans-serif;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1rem;padding:0 0 1rem}
-canvas{display:block;width:min(100vw,calc((100svh - 8rem)*var(--r,.8)));height:auto}nav{display:flex;flex-wrap:wrap;justify-content:center;gap:.6rem 1.4rem;align-items:center;padding:0 1rem}button,nav a{font:700 1rem/1 Overpass,Arial,sans-serif;color:#fff;background:none;border:0;padding:.7rem .2rem .55rem;text-decoration:underline;text-underline-offset:.25em;cursor:pointer}nav .b{background:#f5b82a;color:#17222e;text-decoration:none;border-radius:6px;padding:.85rem 1.2rem .7rem}:focus-visible{outline:3px solid #8fc1df;outline-offset:3px}</style></head>
-<body><canvas id="c" width="1080" height="1350" role="img" aria-label="Fireworks over a solar farm at night. Golden sparks form the Clinton Security stag, then 2027. Happy New Year, Vivek and RJ. Thank you for trusting us with your website. Wishing you and your whole team a safe and happy year. From Saddam at TechsoulPRO."></canvas>
-<nav><a class="b" id="nx" href="card.html?clients">Open the card for your clients</a><button id="again" type="button">Play again</button><a id="v" href="assets/new-year-card.mp4" download="Happy-New-Year-2027.mp4">Save video</a><a id="p" href="assets/card-for-clinton.png" download="Happy-New-Year-2027.png">Save picture</a><a href="./">See your solar farm page</a></nav>
-<script src="assets/scene.js"></script><script src="assets/stag-points.js"></script><script src="assets/card.js"></script><script>
-const c=document.getElementById('c'),own=CARD.h>1350;c.height=CARD.h;c.style.setProperty('--r',1080/CARD.h);
-if(own){const $=i=>document.getElementById(i);c.setAttribute('aria-label','Fireworks over a solar farm at night. Golden sparks form the Clinton Security stag, then 2027. Happy New Year. Wishing our clients, our guards and our communities a safe and happy 2027. Clinton Security Services, 1300 909 664.');$('nx').textContent='Back to your card';$('nx').href='card.html';$('v').href='assets/clinton-status.mp4';$('v').download='Clinton-Security-New-Year-2027.mp4';$('p').href='assets/card-from-clinton.png';$('p').download='Clinton-Security-New-Year-2027.png'}
-const still=matchMedia('(prefers-reduced-motion:reduce)').matches;let t0;
-function f(n){t0??=n;const t=(n-t0)/1000;drawCard(c,Math.min(t,CARD_LEN+.8));if(t<CARD_LEN+.8)requestAnimationFrame(f)}
-cardReady.then(()=>{if(still)drawCard(c,8.9+.8);else requestAnimationFrame(f)});
-document.getElementById('again').onclick=()=>{const run=t0===undefined||performance.now()-t0>(CARD_LEN+.8)*1000;t0=undefined;if(run)requestAnimationFrame(f)};
-</script></body></html>
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#cfe6fb">
+<title>Happy New Year 2027 | TechsoulPRO</title>
+<meta property="og:title" content="Happy New Year, Vivek and RJ">
+<meta property="og:description" content="A New Year card from Saddam at TechsoulPRO.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://saddam-110.github.io/clinton-new-year/assets/card-for-clinton.png">
+<style>
+@font-face{font-family:Overpass;src:url(assets/overpass.woff2) format("woff2");font-weight:400 900;font-display:swap}
+@font-face{font-family:Marcellus;src:url(assets/marcellus.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Bricolage Grotesque";src:url(assets/bricolage.woff2) format("woff2");font-weight:400 800;font-display:swap}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{--w:1080;--h:1350;--bg:#cfe6fb;--ink:#0b2140;--quiet:#1f3a5f;--line:#6f8fb3;--main:#0b63ff;--mainh:#0853d8;--onmain:#fff;--focus:#0b2140;--accent:#0b2140;--glow:none;--ui:"Bricolage Grotesque",Arial,sans-serif;--big:700 1.35rem/1.3 var(--ui);background:var(--bg)}
+html.clients{--h:1920;--bg:#0a0716;--ink:#fff6e6;--quiet:#d9cdd6;--line:#7d6c86;--main:#ffcf86;--mainh:#ffdda8;--onmain:#1d1026;--focus:#9fd0ff;--accent:#ffcf86;--glow:0 0 12px #0a0716,0 0 4px #0a0716;--ui:Overpass,Arial,sans-serif;--big:400 1.35rem/1.3 Marcellus,Georgia,serif}
+body{margin:0;min-height:100svh;background:var(--bg);color:var(--ink);font:500 1rem/1.4 var(--ui);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1rem;padding-bottom:max(1rem,env(safe-area-inset-bottom))}
+#stage{position:relative;width:min(100%,calc((100svh - 6.5rem)*var(--w)/var(--h)));aspect-ratio:var(--w)/var(--h);overflow:hidden}
+#stage canvas,#stage video{position:absolute;inset:0;display:block;width:100%;height:100%}
+#stage canvas{cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+#stage p{position:absolute;left:0;right:0;margin:0;text-align:center;pointer-events:none}
+#load{top:46%;font:var(--big);color:var(--accent)}
+#hint{top:3.5%;color:var(--ink);text-shadow:var(--glow);opacity:0;transition:opacity .6s}
+#hint.on{opacity:.9}
+nav{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:.25rem 1.5rem;padding:0 1rem}
+nav a,nav button{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:44px;padding:.15rem .25rem 0;font:500 1rem/1.2 var(--ui);color:var(--quiet);background:none;border:0;text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:.3em;cursor:pointer}
+nav a:hover,nav button:hover{color:var(--ink);text-decoration-color:currentColor}
+nav .main{min-height:48px;padding:.2rem 1.3rem 0;background:var(--main);color:var(--onmain);font-weight:700;text-decoration:none;border-radius:6px}
+nav .main:hover{background:var(--mainh);color:var(--onmain)}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+@media (max-width:640px){
+  body{justify-content:flex-start}
+  #stage{width:100%}
+  nav .main{flex:1 0 100%}
+}
+@media (prefers-reduced-motion:reduce){#hint{transition:none}}
+</style>
+<script>
+// Each card has its own scene, so load only the one this link needs.
+const clients = new URLSearchParams(location.search).has('clients');
+document.documentElement.classList.toggle('clients', clients);
+if (clients) document.querySelector('meta[name=theme-color]').content = '#0a0716';
+const sceneReady = new Promise((ok, fail) => {
+  const s = document.createElement('script');
+  s.src = clients ? 'assets/card3d.js' : 'assets/card-techsoul.js';
+  s.onload = ok; s.onerror = fail;
+  document.head.append(s);
+});
+sceneReady.catch(() => {});
+</script>
+</head>
+<body>
+<main id="stage">
+  <canvas id="c" role="img" aria-label="A bright daylight studio where glossy blue tubes write 2027, with the TechsoulPRO logo as the zero, while coloured balls rain down and bounce. Happy New Year, Vivek and RJ. Thank you for trusting us with your website. We wish you and your team a safe and happy year. From Saddam at TechsoulPRO."></canvas>
+  <p id="load" role="status">Setting up your card</p>
+  <p id="hint" aria-hidden="true">Tap the balls</p>
+</main>
+<nav aria-label="Card options">
+  <a class="main" id="toClients" href="card.html?clients">Open the card for your clients</a>
+  <button class="main" id="share" type="button" hidden>Share this card</button>
+  <button id="again" type="button">Play again</button>
+  <a id="saveVideo" href="assets/new-year-card.mp4" download="Happy-New-Year-2027.mp4">Save video</a>
+  <a id="savePicture" href="assets/card-for-clinton.png" download="Happy-New-Year-2027.png">Save picture</a>
+  <a id="back" href="./">See your solar farm page</a>
+</nav>
+<script>
+const $ = id => document.getElementById(id);
+const canvas = $('c'), stage = $('stage'), hint = $('hint');
+const VIDEO = clients ? 'assets/clinton-status.mp4' : 'assets/new-year-card.mp4';
+const PICTURE = clients ? 'assets/card-from-clinton.png' : 'assets/card-for-clinton.png';
+const VIDEO_NAME = 'Clinton-Security-New-Year-2027.mp4';
+const STILL = clients ? 11.5 : 11, HINT_AT = clients ? 10.5 : 9, SLOW_MS = 45, SAMPLE = 60, WARMUP = 10;
+
+if (clients) {
+  document.title = 'Happy New Year 2027 | Clinton Security Services';
+  canvas.setAttribute('aria-label', 'Fireworks over a solar farm and wind turbines at night, with a patrol car on the road. Golden sparks form the Clinton Security stag, then 2027. Happy New Year. Wishing our clients, our guards and our communities a safe and happy 2027. Clinton Security Services, 1300 909 664.');
+  $('load').textContent = 'Lighting the fireworks';
+  hint.textContent = 'Tap the sky';
+  $('toClients').hidden = $('saveVideo').hidden = true;
+  $('share').hidden = false;
+  $('savePicture').href = PICTURE;
+  $('savePicture').download = 'Clinton-Security-New-Year-2027.png';
+  $('back').href = 'card.html';
+  $('back').textContent = 'Back to your card';
+}
+
+const calm = matchMedia('(prefers-reduced-motion:reduce)').matches;
+let card, video, raf = 0, last = 0, t = 0, stopAt = Infinity, tapped = false;
+let frames = 0, spent = 0;
+let aimX = 0, aimY = 0, tiltX = 0, tiltY = 0;
+
+function useVideo() {
+  if (video) return;
+  cancelAnimationFrame(raf); raf = 0; card = null;
+  $('load').hidden = hint.hidden = true;
+  video = document.createElement('video');
+  video.muted = video.playsInline = video.controls = true;
+  video.autoplay = !calm;
+  video.poster = PICTURE;
+  video.src = VIDEO;
+  video.setAttribute('aria-label', canvas.getAttribute('aria-label'));
+  canvas.replaceWith(video);
+  if (!calm) video.play().catch(() => {});
+}
+
+function paint() {
+  try { card.draw(t); } catch (e) { useVideo(); }
+}
+
+function frame(now) {
+  raf = 0;
+  const dt = last ? now - last : 0;
+  last = now;
+  // Skip the first few frames: shader compiling is a one-off, not the device's speed.
+  if (dt && frames < SAMPLE + WARMUP && ++frames > WARMUP) {
+    spent += dt;
+    if (spent > SLOW_MS * SAMPLE) return useVideo();
+  }
+  t += Math.min(dt, 250) / 1000;
+  tiltX += (aimX - tiltX) * Math.min(1, dt / 220);
+  tiltY += (aimY - tiltY) * Math.min(1, dt / 220);
+  card.tilt(tiltX, tiltY);
+  paint();
+  if (!card) return;
+  $('load').hidden = true;
+  if (!tapped) hint.classList.toggle('on', t >= HINT_AT);
+  if (t < stopAt) run();
+}
+function run() { if (!raf && card && !document.hidden) raf = requestAnimationFrame(frame); }
+
+document.addEventListener('visibilitychange', () => {
+  last = 0;
+  if (document.hidden) { cancelAnimationFrame(raf); raf = 0; }
+  else if (card) { if (t < stopAt) run(); else paint(); }
+});
+
+canvas.addEventListener('click', e => {
+  if (!card) return;
+  const r = canvas.getBoundingClientRect();
+  card.tap((e.clientX - r.left) / r.width, (e.clientY - r.top) / r.height, t);
+  tapped = true; hint.classList.remove('on');
+  if (calm) { if (t >= stopAt) last = 0; stopAt = Math.max(stopAt === Infinity ? 0 : stopAt, t + 4.5); run(); }
+});
+
+if (!calm) {
+  const unit = v => Math.max(-1, Math.min(1, v));
+  addEventListener('pointermove', e => { aimX = unit(e.clientX / innerWidth * 2 - 1); aimY = unit(e.clientY / innerHeight * 2 - 1); });
+  document.documentElement.addEventListener('pointerleave', () => { aimX = aimY = 0; });
+  // iOS asks for permission before sharing orientation, so leave it off there.
+  if (window.DeviceOrientationEvent && typeof DeviceOrientationEvent.requestPermission !== 'function') {
+    let g0, b0;
+    addEventListener('deviceorientation', e => {
+      if (e.gamma === null || e.beta === null) return;
+      g0 ??= e.gamma; b0 ??= e.beta;
+      aimX = unit((e.gamma - g0) / 25); aimY = unit((e.beta - b0) / 25);
+    });
+  }
+}
+
+$('again').addEventListener('click', () => {
+  if (video) { video.currentTime = 0; video.play().catch(() => {}); return; }
+  if (!card) return;
+  // Retire old fireworks, otherwise they would go off again at the same time in the replay.
+  if (clients) for (let i = 0; i < 6; i++) card.tap(.5, .1, -100);
+  t = 0; last = 0;
+  stopAt = calm ? card.LEN : Infinity;
+  hint.classList.remove('on');
+  run();
+});
+
+if (clients) {
+  const btn = $('share'), label = btn.textContent;
+  let canShare = false, file, loading;
+  try { canShare = !!navigator.share && navigator.canShare({ files: [new File(['x'], VIDEO_NAME, { type: 'video/mp4' })] }); } catch (e) {}
+  const getFile = () => loading ??= fetch(VIDEO).then(r => { if (!r.ok) throw Error(r.status); return r.blob(); })
+    .then(b => file = new File([b], VIDEO_NAME, { type: 'video/mp4' }))
+    .catch(e => { loading = null; throw e; });
+  const save = () => { const a = document.createElement('a'); a.href = VIDEO; a.download = VIDEO_NAME; document.body.append(a); a.click(); a.remove(); };
+  // Phones only allow sharing right after a tap, so have the file ready before it.
+  if (canShare) addEventListener('load', () => setTimeout(() => getFile().catch(() => {}), 3000));
+  btn.addEventListener('click', async () => {
+    if (!canShare) return save();
+    try {
+      if (!file) { btn.textContent = 'Getting the video'; await getFile(); }
+      btn.textContent = label;
+      await navigator.share({ files: [file] });
+    } catch (e) {
+      btn.textContent = label;
+      if (e.name === 'AbortError') return;
+      if (e.name === 'NotAllowedError' && file) btn.textContent = 'Video ready, tap to share';
+      else save();
+    }
+  });
+}
+
+canvas.addEventListener('webglcontextlost', useVideo);
+(async () => {
+  try {
+    await sceneReady;
+    card = await makeCard(canvas);
+    if (calm) { t = STILL; stopAt = STILL; }
+    run();
+  } catch (e) { useVideo(); }
+})();
+</script>
+</body>
+</html>
